@@ -64,5 +64,124 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Scripe is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://scripe.io/
+Scripe provides a collaborative document editing platform that enables teams to create, organize, and share rich content in real time. The service offers features such as nested pages, version history, granular permissions, and integrations with popular tools. Users can build knowledge bases, project documentation, and internal wikis, leveraging a clean interface and powerful search capabilities. Scripe aims to streamline knowledge management for businesses of all sizes, enhancing productivity and information accessibility across distributed teams.
+
+**Areas:** Company · Collaboration · Documentation · Knowledge-Management · Real-Time
+
+## Scripe on APIs.io
+
+Everything profiled for Scripe is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/scripe-io/](https://apis.io/providers/scripe-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Scripe API](https://apis.io/apis/scripe-io/scripe-api/) — Scripe API provides programmatic access to notes and document management features.
+- [Scripe API](https://apis.io/apis/scripe-io/scripe-io-api/) — Scripe API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-28); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetV1IdeasIdeaidResponse](https://apis.io/schemas/scripe-io/scripe-io-get-v1-ideas-ideaid-response/)
+- [GetV1IdeasResponse](https://apis.io/schemas/scripe-io/scripe-io-get-v1-ideas-response/)
+- [GetV1JobsJobidResponse](https://apis.io/schemas/scripe-io/scripe-io-get-v1-jobs-jobid-response/)
+- [PatchV1IdeasIdeaidRequest](https://apis.io/schemas/scripe-io/scripe-io-patch-v1-ideas-ideaid-request/)
+- [PatchV1PostsPostidMediaRequest](https://apis.io/schemas/scripe-io/scripe-io-patch-v1-posts-postid-media-request/)
+- [PatchWebhookEndpointsIdRequest](https://apis.io/schemas/scripe-io/scripe-io-patch-webhook-endpoints-id-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Scripe Io Context](https://apis.io/jsonld/scripe-io/scripe-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Scripe API Rules](https://apis.io/rules/scripe-io/scripe-io-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Scripe Authentication](https://apis.io/security/scripe-io/scripe-io-authentication/)
+- [Scripe Domain Security](https://apis.io/security/scripe-io/scripe-io-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Scripe Plans Pricing](https://apis.io/plans/scripe-io/scripe-io-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://scripe.io/)
+- [Documentation](https://docs.scripe.io/)
+- [Getting started](https://scripe.io/docs/workflows/team-admin-setup)
+- [API reference](https://scripe.io/developers/api-reference/notes/update-a-note)
+
+## API Evangelist rating
+
+**Kin Score 44.1** — developing · rubric 0.30.0 · scored 2026-12-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 53.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 50.0 |
+| Access clarity | 23.0 |
+
+**Agent readiness 34.0** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/scripe-io/](https://apis.io/providers/scripe-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Scripe: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/scripe-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
